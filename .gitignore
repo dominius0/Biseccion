@@ -1,0 +1,7 @@
+*.o
+*.a
+*.so
+*.exe
+prog_*
+*.pic.o
+.git/
